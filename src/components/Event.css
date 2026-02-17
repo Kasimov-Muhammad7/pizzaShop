@@ -1,0 +1,123 @@
+/* ==========================
+   Event Component Styles
+   ========================== */
+.event-type {
+  margin: 60px 0;
+}
+
+.event-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.small,
+.large {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  padding: 0 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  color: #fff;
+}
+
+.small2,
+.large2 {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.event-grid .small {
+  width: 350px;
+  height: 270px;
+}
+
+.event-grid .large {
+  width: 580px;
+  height: 270px;
+}
+
+.event-grid p {
+  font-weight: 500;
+  font-size: 25px;
+  color: #d7d4d4;
+  line-height: 110%;
+  width: 180px;
+}
+
+.event-grid .more-btn {
+  width: 204px;
+  height: 38px;
+}
+
+.other {
+  padding: 0;
+  margin: 0;
+}
+
+.event-grid h2 {
+  font-weight: 800;
+  font-size: 68px;
+  color: #ffffff;
+  text-align: end;
+}
+
+.event-grid .info {
+  width: 350px;
+  font-weight: 400;
+  font-size: 18px;
+  text-align: right;
+  color: #888181;
+  margin: 0;
+}
+
+/* ==========================
+     Responsive Styles
+     ========================== */
+@media (max-width: 600px) {
+  .small2,
+  .large2 {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  /* Hamma karta bir xil bo‘lsin */
+  .small,
+  .large {
+    width: 100%;
+    height: 220px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+  }
+
+  .event-grid p {
+    font-size: 18px;
+    width: 100%;
+  }
+
+  .event-grid h2 {
+    font-size: 36px;
+    text-align: center;
+  }
+
+  .event-grid .info {
+    width: 100%;
+    text-align: center;
+    font-size: 16px;
+  }
+
+  .event-grid .more-btn {
+    width: 100%;
+    max-width: 180px;
+    margin: 10px auto 0;
+  }
+}

@@ -1,0 +1,14 @@
+body {
+  background: linear-gradient(
+    245.71deg,
+    #0f0700 4.96%,
+    #0c0401 33.7%,
+    #130b04 68.41%,
+    #1c0f05 96.42%
+  );
+  font-family: 'Poppins', sans-serif;
+  padding: 30px 80px;
+}
+html {
+  scroll-behavior: smooth;
+}
